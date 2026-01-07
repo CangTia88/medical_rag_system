@@ -1,0 +1,44 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.ipynb_checkpoints/
+
+# 数据
+data/processed/
+*.pkl
+*.pickle
+*.parquet
+*.feather
+
+# 环境
+.env
+.env.local
+.env.*.local
+
+# 日志
+logs/*.log
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-*
+
+# 系统
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Milvus
+milvus_data/
+milvus.db
+
+# 其他
+temp/
+tmp/
